@@ -28,6 +28,8 @@ O projeto possui:
 
 Foram criados testes para diferentes tamanhos de mensagem, incluindo os casos de fronteira de 140 e 141 caracteres.
 
+Pré-requisito: JDK 23 ou superior, porque o `pom.xml` compila para Java 23.
+
 Os testes podem ser executados pelo Maven com:
 
 ```bash
